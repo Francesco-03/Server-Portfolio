@@ -1,0 +1,45 @@
+{
+  "kind": "collectionType",
+  "collectionName": "operas",
+  "info": {
+    "singularName": "opera",
+    "pluralName": "operas",
+    "displayName": "Opera"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Titolo": {
+      "type": "string"
+    },
+    "Foto": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files"
+      ]
+    },
+    "Descrizione": {
+      "type": "text"
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "Titolo",
+      "required": true
+    },
+    "Tipo": {
+      "type": "enumeration",
+      "required": true,
+      "enum": [
+        "Pittura",
+        "Scultura"
+      ]
+    },
+    "Tecnica": {
+      "type": "string"
+    }
+  }
+}
